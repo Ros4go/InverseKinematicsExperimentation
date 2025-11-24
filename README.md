@@ -1,5 +1,4 @@
-# Inverse Kinematics — Exercice ISART Digital Paris  
-PIRIS Marius  
+# Inverse Kinematics — Experiment
 
 ## Objectif du projet  
 Ce projet Unity met en œuvre plusieurs variantes d’Inverse Kinematics (IK) pour manipuler une chaîne d’articulations :  
@@ -16,5 +15,3 @@ Ce projet Unity met en œuvre plusieurs variantes d’Inverse Kinematics (IK) po
 ## Pistes d’amélioration  
 - Ajout de contraintes d’angle plus réalistes (twist / cone limit).  
 - Intégration d’un alignement de rotation du dernier joint sur celle du target.  
-
-PIRIS Marius — ISART DIGITAL PARIS  
